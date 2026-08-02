@@ -1,7 +1,7 @@
 {
   "name": "qubo-x402-engine",
-  "version": "1.0.0",
-  "description": "High-performance C-kernel QUBO solver with native x402 revenue stream hooks. Dual monetization: pay-per-execution API + marketplace metered plugin license. Landauer-aware, post-quantum ready, Genesis Conductor integrated.",
+  "version": "1.1.0",
+  "description": "High-performance C-kernel QUBO solver with native x402 revenue stream hooks. Dual monetization: pay-per-execution API + marketplace metered plugin license. Landauer-aware, post-quantum ready, Genesis Conductor integrated. Stripe products live for MRR.",
   "entrypoint": "bin/qubo_kernel.so",
   "author": "Kovach Enterprises / Genesis Conductor",
   "license": "Proprietary + x402 metered",
@@ -13,7 +13,15 @@
       "revenue_stream_a": "direct_x402_microtransactions",
       "revenue_stream_b": "marketplace_recurring_license",
       "price_per_call_usd": 0.001,
-      "license_tiers": ["basic", "pro", "sovereign"]
+      "license_tiers": ["basic", "pro", "sovereign"],
+      "stripe": {
+        "stream1_product": "prod_Uzn1PKuMoDffyr",
+        "stream1_price_token_pack_10k": "price_1TznRz83rUTOwUCsfsTU1P4L",
+        "stream2_product": "prod_Uzn1AfsE3beCCK",
+        "stream2_price_basic_monthly": "price_1TznS583rUTOwUCstULkTfFs",
+        "stream2_price_pro_monthly": "price_1TznS983rUTOwUCsYvDZQQE1",
+        "stream2_price_sovereign_monthly": "price_1TznSD83rUTOwUCsBQZ7P9gC"
+      }
     }
   },
   "capabilities": [
