@@ -1,0 +1,44 @@
+{
+  "name": "qubo-x402-engine",
+  "version": "1.0.0",
+  "description": "High-performance C-kernel QUBO solver with native x402 revenue stream hooks. Dual monetization: pay-per-execution API + marketplace metered plugin license. Landauer-aware, post-quantum ready, Genesis Conductor integrated.",
+  "entrypoint": "bin/qubo_kernel.so",
+  "author": "Kovach Enterprises / Genesis Conductor",
+  "license": "Proprietary + x402 metered",
+  "marketplace": {
+    "publisher": "kovach-enterprises",
+    "monetization": {
+      "model": "hybrid_metered",
+      "x402_endpoint": "https://api.kovachenterprises.com/v1/solve-qubo",
+      "revenue_stream_a": "direct_x402_microtransactions",
+      "revenue_stream_b": "marketplace_recurring_license",
+      "price_per_call_usd": 0.001,
+      "license_tiers": ["basic", "pro", "sovereign"]
+    }
+  },
+  "capabilities": [
+    "matrix_reduction",
+    "metropolis_sweeps",
+    "fast_c_bindings",
+    "hamiltonian_penalty_updates",
+    "simulated_annealing",
+    "x402_payment_gate"
+  ],
+  "constraints": {
+    "max_function_lines": 25,
+    "max_nesting_depth": 2,
+    "memory": "static_arrays_stack_bound",
+    "max_size": 256
+  },
+  "integrations": [
+    "genesis-conductor-ucp-integration",
+    "diamondnode-qubo-economics-strategist",
+    "agentregistry",
+    "trace-consent",
+    "maru",
+    "stripe",
+    "github"
+  ],
+  "vpd_tier": "High",
+  "crystalline_target": 0.95
+}
